@@ -17,6 +17,8 @@ https://mcp.hostino.ai/mcp
 | [hostino-api](https://github.com/Hostino-ai/hostino-api) | REST API: OpenAPI specification, Postman collection and examples |
 | [hostino-templates](https://github.com/Hostino-ai/hostino-templates) | Starter apps that deploy as they are to Hostino Node.js hosting |
 | [deploy-action](https://github.com/Hostino-ai/deploy-action) | GitHub Action: deploy a Node.js or Next.js app to Hostino on every push |
+| [examples](https://github.com/Hostino-ai/examples) | Connect AI agents to Hostino MCP: MCP SDK, Claude API, Claude Agent SDK, OpenAI Agents SDK, LangChain and Vercel AI SDK |
+| [n8n-workflows](https://github.com/Hostino-ai/n8n-workflows) | Ready-made n8n workflows: domain renewal alerts, daily site health report, weekly WordPress backups |
 
 ## Links
 
